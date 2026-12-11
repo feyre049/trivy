@@ -3,7 +3,6 @@ name: Trivy Security Scan
 on: [push, pull_request]
 
 jobs:
-
   checkout:
     runs-on: ubuntu-latest
     steps:
